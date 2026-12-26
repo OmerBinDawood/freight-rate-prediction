@@ -1,0 +1,22 @@
+train to,test,option,MAE all,MAE normal,MAPE normal %,bias normal,trend/yr %
+6,7-8,final model,157.93,107.64,4.59,104.57,17.85
+6,7-8,no trend,100.25,49.08,2.11,-36.73,
+6,7-8,trees only,106.38,55.3,2.36,-39.55,
+6,7-8,trees only + quote_signal,129.3,78.63,4.0,-23.4,
+6,7-8,final + quote_signal,153.54,103.17,4.21,99.75,17.85
+6,7-8,"final, odd labels kept",170.68,120.52,5.2,116.2,19.82
+6,7-8,"final, negative weight = missing",157.86,107.57,4.59,104.53,17.85
+8,9-10,final model,102.32,49.67,2.04,-33.99,6.37
+8,9-10,no trend,157.52,105.7,4.43,-104.98,
+8,9-10,trees only,170.07,118.43,4.86,-117.87,
+8,9-10,trees only + quote_signal,135.55,83.45,3.29,-81.82,
+8,9-10,final + quote_signal,98.85,46.16,1.88,-32.51,6.37
+8,9-10,"final, odd labels kept",105.89,53.31,2.21,-30.82,6.77
+8,9-10,"final, negative weight = missing",102.49,49.86,2.05,-33.81,6.37
+9,10,final model,96.12,36.53,1.54,12.24,8.34
+9,10,no trend,128.82,69.77,3.03,-66.52,
+9,10,trees only,139.2,80.29,3.4,-77.13,
+9,10,trees only + quote_signal,123.67,64.53,2.68,-54.03,
+9,10,final + quote_signal,94.63,35.02,1.48,2.76,8.34
+9,10,"final, odd labels kept",102.46,43.03,1.87,13.73,8.62
+9,10,"final, negative weight = missing",96.67,37.08,1.57,12.36,8.34
