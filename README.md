@@ -14,7 +14,9 @@ python predict.py       # writes validation_predictions.csv and december_predict
 python score.py --predictions validation_predictions.csv --december-predictions december_predictions.csv
 ```
 
-Tested on Python 3.13. The assessment's CSV files are not in this repository. Put these four in `data/` first: `train_test.csv`, `validation.csv`, `validation_predictions_template.csv`, `december_chart_inputs.csv`.
+Tested on Python 3.13. Versions are pinned because newer scikit-learn builds slightly different trees (typical change 0.1%).
+
+The assessment's CSV files are not in this repository. Put these four in `data/` first: `train_test.csv`, `validation.csv`, `validation_predictions_template.csv`, `december_chart_inputs.csv`.
 
 ## Files
 
